@@ -19,8 +19,7 @@ Following alerts of periodic, fixed-interval encrypted outbound traffic from a *
 **Volatility Command:**
 ```bash
 python3 vol.py -f ../dump.raw windows.pstree.PsTree
-```bash
-python3 vol.py -f ../dump.raw windows.pstree.PsTree
+
 ```
 
 * **Initial Execution (`PID 3744` — `scvhost.exe`):** User `dani` executed a masquerading binary (`scvhost.exe`, typosquatting legitimate `svchost.exe`) located at `C:\Users\dani\Desktop\scvhost.exe`.
